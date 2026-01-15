@@ -1,0 +1,11 @@
+ques.1 - What is refund policy
+ques.2 - what is Experiential Learning
+ques.3- what are Staffing & Search
+ques.4 - what is the Assessments
+ques.5 - tell me about Blanchard
+ques.6- what is Sales Solutions (SS)
+ques.7 - what is Individual Effectiveness (IE)
+ques.8 - what is Leadership Development (LD)
+ques.9 - what is Building Intelligence (BI)
+ques.10 - what is Culture Management (CM)
+

@@ -1,0 +1,1858 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Corporate HR Solutions | BYLD Group – Expert Corporate Solutions for Performance & Growth</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            overflow-x: hidden;
+        }
+
+        /* Header Styles */
+        .topbar {
+            background: #f8f9fa;
+            padding: 10px 0;
+            border-bottom: 1px solid #e9ecef;
+        }
+
+        .topbar .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .topbar-contact {
+            display: flex;
+            gap: 30px;
+        }
+
+        .topbar-contact a {
+            color: #666;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        .topbar-contact i {
+            margin-right: 8px;
+            color: #2196F3;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 15px;
+        }
+
+        .social-links a {
+            color: #666;
+            font-size: 18px;
+            transition: color 0.3s;
+        }
+
+        .social-links a:hover {
+            color: #2196F3;
+        }
+
+        /* Main Header */
+        .main-header {
+            background: white;
+            padding: 15px 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .header-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 36px;
+            font-weight: bold;
+            color: #2196F3;
+            text-decoration: none;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+
+        .nav-menu a {
+            color: #333;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .nav-menu a:hover {
+            color: #2196F3;
+        }
+
+        /* Hero Section */
+        .hero-section {
+            background: linear-gradient(135deg, rgba(33, 150, 243, 0.9), rgba(25, 118, 210, 0.9)), 
+                        url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600"><rect fill="%23f0f8ff" width="1200" height="600"/><circle cx="200" cy="150" r="100" fill="%23e3f2fd" opacity="0.5"/><circle cx="1000" cy="450" r="150" fill="%23e3f2fd" opacity="0.3"/></svg>');
+            min-height: 80vh;
+            display: flex;
+            align-items: center;
+            position: relative;
+        }
+
+        .hero-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .hero-text h1 {
+            font-size: 3rem;
+            color: white;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+
+        .hero-text p {
+            font-size: 1.2rem;
+            color: rgba(255,255,255,0.9);
+            margin-bottom: 30px;
+        }
+
+        .cta-button {
+            background: #FF9800;
+            color: white;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            transition: transform 0.3s;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(255, 152, 0, 0.4);
+        }
+
+        .hero-image {
+            text-align: center;
+        }
+
+        .hero-image::after {
+            content: "🚀";
+            font-size: 200px;
+            opacity: 0.8;
+        }
+
+        /* Services Section */
+        .services-section {
+            padding: 80px 20px;
+            background: white;
+        }
+
+        .services-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .section-header h2 {
+            font-size: 2.5rem;
+            color: #333;
+            margin-bottom: 20px;
+        }
+
+        .section-header p {
+            font-size: 1.1rem;
+            color: #666;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+        }
+
+        .service-card {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+        }
+
+        .service-icon {
+            font-size: 3rem;
+            color: #2196F3;
+            margin-bottom: 20px;
+        }
+
+        .service-card h3 {
+            font-size: 1.3rem;
+            color: #333;
+            margin-bottom: 15px;
+        }
+
+        .service-card p {
+            color: #666;
+            line-height: 1.6;
+        }
+
+        /* About Section */
+        .about-section {
+            padding: 80px 20px;
+            background: #f8f9fa;
+        }
+
+        .about-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .about-text h2 {
+            font-size: 2.5rem;
+            color: #333;
+            margin-bottom: 20px;
+        }
+
+        .about-text p {
+            color: #666;
+            margin-bottom: 20px;
+            line-height: 1.7;
+        }
+
+        .about-video {
+            text-align: center;
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+
+        .video-placeholder {
+            background: #e3f2fd;
+            height: 300px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #2196F3;
+            font-size: 4rem;
+        }
+
+        /* Statistics Section */
+        .stats-section {
+            padding: 60px 20px;
+            background: #2196F3;
+            color: white;
+        }
+
+        .stats-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 40px;
+            text-align: center;
+        }
+
+        .stat-item h3 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        .stat-item p {
+            font-size: 1rem;
+            opacity: 0.9;
+        }
+
+        /* Contact Section */
+        .contact-section {
+            padding: 80px 20px;
+            background: white;
+        }
+
+        .contact-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+        }
+
+        .contact-form {
+            background: #f8f9fa;
+            padding: 40px;
+            border-radius: 10px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            color: #333;
+            font-weight: 500;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 14px;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .submit-btn {
+            background: #2196F3;
+            color: white;
+            padding: 12px 30px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: background 0.3s;
+        }
+
+        .submit-btn:hover {
+            background: #1976D2;
+        }
+
+        .contact-info h3 {
+            color: #333;
+            margin-bottom: 30px;
+            font-size: 1.8rem;
+        }
+
+        .info-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 25px;
+        }
+
+        .info-item i {
+            color: #2196F3;
+            font-size: 1.2rem;
+            margin-right: 15px;
+            margin-top: 3px;
+        }
+
+        .info-item div {
+            color: #666;
+            line-height: 1.6;
+        }
+
+        /* Footer */
+        .footer {
+            background: #333;
+            color: white;
+            padding: 50px 20px 20px;
+        }
+
+        .footer-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 30px;
+        }
+
+        .footer-section h4 {
+            margin-bottom: 20px;
+            color: white;
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section ul li {
+            margin-bottom: 10px;
+        }
+
+        .footer-section ul li a {
+            color: #ccc;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer-section ul li a:hover {
+            color: white;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid #555;
+            color: #ccc;
+        }
+
+        /* Chatbot Styles */
+        #chatbot-container {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            width: 350px;
+            height: 500px;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 5px 30px rgba(0,0,0,0.3);
+            display: none;
+            flex-direction: column;
+            z-index: 1000;
+            animation: slideIn 0.3s ease-out;
+        }
+
+        @keyframes slideIn {
+            from { 
+                opacity: 0; 
+                transform: translateY(20px); 
+            }
+            to { 
+                opacity: 1; 
+                transform: translateY(0); 
+            }
+        }
+
+        #chatbot-header {
+            background: linear-gradient(135deg, #2196F3, #1976D2);
+            color: white;
+            padding: 15px;
+            border-radius: 15px 15px 0 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        #chatbot-header h3 {
+            font-size: 16px;
+            margin: 0;
+        }
+
+        #close-chatbot {
+            background: none;
+            border: none;
+            color: white;
+            font-size: 20px;
+            cursor: pointer;
+            width: 25px;
+            height: 25px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        #chat-messages {
+            flex: 1;
+            overflow-y: auto;
+            padding: 15px;
+            background: #f5f5f5;
+            position: relative;
+            scroll-behavior: smooth;
+        }
+
+        .message {
+            margin-bottom: 15px;
+            animation: fadeIn 0.3s ease-in;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .user-message {
+            text-align: right;
+        }
+
+        .user-message .message-bubble {
+            background: #2196F3;
+            color: white;
+            padding: 10px 15px;
+            border-radius: 15px 15px 5px 15px;
+            display: inline-block;
+            max-width: 80%;
+            word-wrap: break-word;
+        }
+
+        .bot-message .message-bubble {
+            background: white;
+            color: #333;
+            padding: 15px;
+            border-radius: 15px 15px 15px 5px;
+            display: inline-block;
+            max-width: 85%;
+            word-wrap: break-word;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+            line-height: 1.6;
+            font-size: 14px;
+        }
+
+        /* CRITICAL: Enhanced markdown styling for ChatGPT-like formatting */
+        .bot-message .message-bubble h1,
+        .bot-message .message-bubble h2,
+        .bot-message .message-bubble h3,
+        .bot-message .message-bubble h4,
+        .bot-message .message-bubble h5,
+        .bot-message .message-bubble h6 {
+            font-weight: bold;
+            color: #333;
+            margin: 16px 0 12px 0;
+            line-height: 1.3;
+        }
+
+        .bot-message .message-bubble h1 { font-size: 18px; }
+        .bot-message .message-bubble h2 { font-size: 16px; }
+        .bot-message .message-bubble h3 { font-size: 15px; }
+        .bot-message .message-bubble h4 { font-size: 14px; }
+
+        .bot-message .message-bubble strong,
+        .bot-message .message-bubble b {
+            font-weight: 600;
+            color: #333;
+        }
+
+        .bot-message .message-bubble em,
+        .bot-message .message-bubble i {
+            font-style: italic;
+            color: #555;
+        }
+
+        .bot-message .message-bubble ul,
+        .bot-message .message-bubble ol {
+            margin: 12px 0;
+            padding-left: 20px;
+        }
+
+        .bot-message .message-bubble ul li,
+        .bot-message .message-bubble ol li {
+            margin: 6px 0;
+            line-height: 1.5;
+            color: #333;
+        }
+
+        .bot-message .message-bubble ul li {
+            list-style-type: disc;
+        }
+
+        .bot-message .message-bubble ol li {
+            list-style-type: decimal;
+        }
+
+        .bot-message .message-bubble p {
+            margin: 10px 0;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        .bot-message .message-bubble p:first-child {
+            margin-top: 0;
+        }
+
+        .bot-message .message-bubble p:last-child {
+            margin-bottom: 0;
+        }
+
+        .bot-message .message-bubble a {
+            color: #2196F3;
+            text-decoration: none;
+        }
+
+        .bot-message .message-bubble a:hover {
+            text-decoration: underline;
+        }
+
+        .bot-message .message-bubble code {
+            background: #f0f8ff;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-family: 'Courier New', monospace;
+            font-size: 13px;
+            color: #d63384;
+        }
+
+        .bot-message .message-bubble pre {
+            background: #f8f9fa;
+            padding: 12px;
+            border-radius: 6px;
+            overflow-x: auto;
+            margin: 12px 0;
+            border-left: 4px solid #2196F3;
+        }
+
+        .bot-message .message-bubble pre code {
+            background: none;
+            padding: 0;
+            color: #333;
+        }
+
+        .bot-message .message-bubble blockquote {
+            border-left: 4px solid #2196F3;
+            padding-left: 15px;
+            margin: 12px 0;
+            font-style: italic;
+            color: #666;
+            background: #f8f9fa;
+            padding: 10px 15px;
+            border-radius: 0 6px 6px 0;
+        }
+
+        .bot-message .message-bubble hr {
+            border: none;
+            border-top: 2px solid #e9ecef;
+            margin: 16px 0;
+        }
+
+        .bot-message .message-bubble table {
+            border-collapse: collapse;
+            width: 100%;
+            margin: 12px 0;
+        }
+
+        .bot-message .message-bubble table th,
+        .bot-message .message-bubble table td {
+            border: 1px solid #dee2e6;
+            padding: 8px 12px;
+            text-align: left;
+        }
+
+        .bot-message .message-bubble table th {
+            background-color: #f8f9fa;
+            font-weight: 600;
+        }
+
+        /* Streaming styles */
+        .streaming-message .message-bubble {
+            background: white;
+            color: #333;
+            padding: 15px;
+            border-radius: 15px 15px 15px 5px;
+            display: inline-block;
+            max-width: 85%;
+            word-wrap: break-word;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+            line-height: 1.6;
+            position: relative;
+        }
+
+        .streaming-cursor::after {
+            content: '▋';
+            color: #2196F3;
+            animation: blink 1s infinite;
+            font-weight: bold;
+        }
+
+        @keyframes blink {
+            0%, 50% { opacity: 1; }
+            51%, 100% { opacity: 0; }
+        }
+
+        .streaming-status {
+            font-size: 11px;
+            color: #999;
+            margin-top: 5px;
+            font-style: italic;
+        }
+
+        /* Scroll to bottom button */
+        #scroll-to-bottom {
+            position: absolute;
+            bottom: 10px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: rgba(33, 150, 243, 0.9);
+            color: white;
+            border: none;
+            border-radius: 20px;
+            padding: 8px 15px;
+            font-size: 12px;
+            cursor: pointer;
+            display: none;
+            z-index: 10;
+            animation: slideUp 0.3s ease-out;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+        }
+
+        @keyframes slideUp {
+            from { 
+                opacity: 0; 
+                transform: translateX(-50%) translateY(10px); 
+            }
+            to { 
+                opacity: 1; 
+                transform: translateX(-50%) translateY(0); 
+            }
+        }
+
+        #scroll-to-bottom:hover {
+            background: rgba(25, 118, 210, 0.9);
+        }
+
+        #chat-input-container {
+            padding: 15px;
+            background: white;
+            border-radius: 0 0 15px 15px;
+            border-top: 1px solid #eee;
+            display: flex;
+            gap: 10px;
+        }
+
+        #chat-input {
+            flex: 1;
+            border: 1px solid #ddd;
+            border-radius: 20px;
+            padding: 10px 15px;
+            outline: none;
+            font-size: 14px;
+        }
+
+        #send-button {
+            background: #2196F3;
+            color: white;
+            border: none;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: background 0.2s;
+        }
+
+        #send-button:hover {
+            background: #1976D2;
+        }
+
+        #send-button:disabled {
+            background: #ccc;
+            cursor: not-allowed;
+        }
+
+        #chatbot-toggle {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, #2196F3, #1976D2);
+            color: white;
+            border: none;
+            border-radius: 50%;
+            cursor: pointer;
+            font-size: 24px;
+            box-shadow: 0 4px 15px rgba(33, 150, 243, 0.4);
+            z-index: 999;
+            transition: transform 0.2s, box-shadow 0.2s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        #chatbot-toggle:hover {
+            transform: scale(1.1);
+            box-shadow: 0 6px 20px rgba(33, 150, 243, 0.6);
+        }
+
+        .typing-indicator {
+            display: none;
+            padding: 10px 15px;
+            background: white;
+            border-radius: 15px;
+            margin-bottom: 10px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+        }
+
+        .typing-dots {
+            display: flex;
+            gap: 4px;
+        }
+
+        .typing-dots span {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: #999;
+            animation: typing 1.4s infinite;
+        }
+
+        .typing-dots span:nth-child(2) {
+            animation-delay: 0.2s;
+        }
+
+        .typing-dots span:nth-child(3) {
+            animation-delay: 0.4s;
+        }
+
+        @keyframes typing {
+            0%, 60%, 100% {
+                transform: translateY(0);
+            }
+            30% {
+                transform: translateY(-10px);
+            }
+        }
+
+        .welcome-message {
+            text-align: center;
+            padding: 20px;
+            color: #666;
+            font-size: 14px;
+        }
+
+        .quick-questions {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            margin-top: 10px;
+        }
+
+        .quick-question-btn {
+            background: #f0f8ff;
+            border: 1px solid #2196F3;
+            color: #2196F3;
+            padding: 8px 12px;
+            border-radius: 15px;
+            cursor: pointer;
+            font-size: 12px;
+            transition: all 0.2s;
+        }
+
+        .quick-question-btn:hover {
+            background: #2196F3;
+            color: white;
+        }
+
+        /* Mobile Responsiveness */
+        @media (max-width: 768px) {
+            .hero-content {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .hero-text h1 {
+                font-size: 2rem;
+            }
+
+            .about-container,
+            .contact-container {
+                grid-template-columns: 1fr;
+            }
+
+            .nav-menu {
+                display: none;
+            }
+
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+
+            #chatbot-container {
+                width: 90vw;
+                height: 70vh;
+                bottom: 10px;
+                right: 5vw;
+            }
+            
+            #chatbot-toggle {
+                bottom: 15px;
+                right: 15px;
+                width: 55px;
+                height: 55px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="topbar">
+        <div class="container">
+            <div class="topbar-contact">
+                <a href="mailto:info@byldgroup.com">
+                    <i class="fas fa-envelope"></i> info@byldgroup.com
+                </a>
+                <a href="tel:1800-102-1345">
+                    <i class="fas fa-phone"></i> 1800-102-1345
+                </a>
+            </div>
+            <div class="social-links">
+                <a href="https://www.facebook.com/BYLDGroup" target="_blank">
+                    <i class="fab fa-facebook"></i>
+                </a>
+                <a href="https://www.linkedin.com/company/byld-group" target="_blank">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+                <a href="https://twitter.com/BYLDGroup" target="_blank">
+                    <i class="fab fa-twitter"></i>
+                </a>
+                <a href="https://www.youtube.com/channel/UC7kOBtc5uLtODiuTYvqgS4g" target="_blank">
+                    <i class="fab fa-youtube"></i>
+                </a>
+                <a href="https://www.instagram.com/byldgroup" target="_blank">
+                    <i class="fab fa-instagram"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Header -->
+    <header class="main-header">
+        <div class="header-container">
+            <a href="#" class="logo">BYLD Group</a>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="#solutions">OUR SOLUTIONS</a></li>
+                    <li><a href="#about">ABOUT US</a></li>
+                    <li><a href="#contact">CONTACT US</a></li>
+                    <li><a href="#careers">CAREERS</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>Driving You toward Individual and Organizational Excellence</h1>
+                <p>With our effective and proven business solutions, we can transform your personal and professional life to help you achieve the pinnacle of success.</p>
+                <a href="#contact" class="cta-button">Contact Now →</a>
+            </div>
+            <div class="hero-image"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section">
+        <div class="about-container">
+            <div class="about-text">
+                <h2>What can we offer?</h2>
+                <p><strong>Nurturing your full potential and abilities with our curated solutions</strong></p>
+                <p>We empower organizations and individuals to excel and achieve sustainable growth by offering them our expertise in learning and people solutions. Further, we are a one-stop destination for business productivity, leadership development, HR solutions, team performance, and other domains.</p>
+                <a href="#solutions" class="cta-button">Learn More →</a>
+            </div>
+            <div class="about-video">
+                <div class="video-placeholder">
+                    <i class="fas fa-play-circle"></i>
+                </div>
+                <p>Nurturing a Healthy and Inclusive Work Culture to Transform the Lives of People Around Us</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-section" id="solutions">
+        <div class="services-container">
+            <div class="section-header">
+                <h2>OUR SOLUTIONS</h2>
+                <p>BYLD Group is committed to making a difference to people and their organizations through its decades of excellence in business solutions, diverse corporate exposure, and skilled workforce. Our clients across various industries believe us in managing, developing, and aligning their corporate needs with their organizational goals and objectives.</p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Experiential Learning</h3>
+                    <p>Immersive learning experiences that engage participants and drive real behavioral change through practical application.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Leadership & Performance</h3>
+                    <p>Develop exceptional leaders and enhance performance across all organizational levels with proven methodologies.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-clipboard-check"></i>
+                    </div>
+                    <h3>Assessments</h3>
+                    <p>Comprehensive assessment tools including DiSC®, Lumina Spark to measure and develop individual and team effectiveness.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h3>Bespoke Solutions</h3>
+                    <p>Customized training and development solutions tailored to meet your organization's specific needs and challenges.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <h3>Coaching</h3>
+                    <p>Professional coaching services including ICF certified coaching and InsideOut™ coaching for personal and professional growth.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <h3>Staffing & Search</h3>
+                    <p>Comprehensive workforce management solutions through YOMA Business Solutions and YOMA Technologies for complete employee lifecycle management.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section class="stats-section">
+        <div class="stats-container">
+            <div class="stat-item">
+                <h3>500,000+</h3>
+                <p>PEOPLE TRAINED</p>
+            </div>
+            <div class="stat-item">
+                <h3>1,000+</h3>
+                <p>YEARS OF ACCUMULATED CONSULTING EXPERIENCE</p>
+            </div>
+            <div class="stat-item">
+                <h3>10+</h3>
+                <p>GLOBAL PARTNERSHIPS</p>
+            </div>
+            <div class="stat-item">
+                <h3>100,000+</h3>
+                <p>ACCESS TO PROFILES</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="contact-container">
+            <div class="contact-form">
+                <h3>Want to Bring the Real Change?</h3>
+                <p>Whether you want to elevate your leadership skills, improve self-awareness, enhance productivity, unlock the full potential of your workforce, or strengthen communication skills, we are here to help you. Fill out the details in our form, and our experts will get back to you soon.</p>
+                
+                <form id="contact-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <input type="text" name="name" placeholder="Enter Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" name="email" placeholder="Work Email" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <input type="tel" name="phone" placeholder="Phone No." required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" name="location" placeholder="Location">
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <input type="text" name="organization" placeholder="Organization" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" name="designation" placeholder="Designation" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <select name="product" required>
+                            <option value="">Select Product/Service</option>
+                            <option value="Leadership and Performance">Leadership and Performance</option>
+                            <option value="Assessments">Assessments</option>
+                            <option value="Coaching">Coaching</option>
+                            <option value="Experiential Learning">Experiential Learning</option>
+                            <option value="Staffing & Search">Staffing & Search</option>
+                        </select>
+                    </div>
+                    
+                    <button type="submit" class="submit-btn">Submit</button>
+                </form>
+            </div>
+            
+            <div class="contact-info">
+                <h3>Contact Us</h3>
+                <div class="info-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <strong>Address</strong><br>
+                        BYLD Group Private Limited, 2nd and 3rd Floor,<br>
+                        Plot No. 48, Sector - 44, Opp. EPF Regional Office,<br>
+                        Gurugram, Haryana - 122003, India
+                    </div>
+                </div>
+                
+                <div class="info-item">
+                    <i class="fas fa-phone"></i>
+                    <div>
+                        <strong>Phone</strong><br>
+                        <a href="tel:1800-102-1345">1800-102-1345</a>
+                    </div>
+                </div>
+                
+                <div class="info-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <strong>Email</strong><br>
+                        <a href="mailto:info@byldgroup.com">info@byldgroup.com</a>
+                    </div>
+                </div>
+                
+                <div class="info-item">
+                    <i class="fas fa-clock"></i>
+                    <div>
+                        <strong>Office Hours</strong><br>
+                        9:00 AM - 6:00 PM
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms & Conditions</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Our Solutions</h4>
+                <ul>
+                    <li><a href="#">Leadership & Performance</a></li>
+                    <li><a href="#">Assessments</a></li>
+                    <li><a href="#">Coaching</a></li>
+                    <li><a href="#">Experiential Learning</a></li>
+                    <li><a href="#">Staffing & Search</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Contact Info</h4>
+                <div class="info-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        Plot No. 48, Sector - 44, Gurugram, Haryana - 122003, India
+                    </div>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-phone"></i>
+                    <div>1800-102-1345</div>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>info@byldgroup.com</div>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/BYLDGroup" target="_blank">
+                        <i class="fab fa-facebook"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/company/byld-group" target="_blank">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="https://twitter.com/BYLDGroup" target="_blank">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                    <a href="https://www.youtube.com/channel/UC7kOBtc5uLtODiuTYvqgS4g" target="_blank">
+                        <i class="fab fa-youtube"></i>
+                    </a>
+                    <a href="https://www.instagram.com/byldgroup" target="_blank">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2025 BYLD Group Private Limited. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Chatbot Toggle Button -->
+    <button id="chatbot-toggle" onclick="toggleChatbot()">
+        💬
+    </button>
+
+    <!-- Chatbot Container -->
+    <div id="chatbot-container">
+        <div id="chatbot-header">
+            <h3>BYLD Assistant</h3>
+            <button id="close-chatbot" onclick="toggleChatbot()">&times;</button>
+        </div>
+        
+        <div id="chat-messages">
+            <div class="welcome-message">
+                <strong>Hi! 👋 Welcome to BYLD Group</strong><br>
+                <small>Ask me anything about our services, staffing solutions, or corporate training programs!</small>
+                
+                <div class="quick-questions">
+                    <button class="quick-question-btn" onclick="askQuickQuestion('What are Staffing & Search services?')">
+                        What are Staffing & Search services?
+                    </button>
+                    <button class="quick-question-btn" onclick="askQuickQuestion('Tell me about YOMA Business Solutions')">
+                        Tell me about YOMA Business Solutions
+                    </button>
+                    <button class="quick-question-btn" onclick="askQuickQuestion('What is the refund policy?')">
+                        What is the refund policy?
+                    </button>
+                    <button class="quick-question-btn" onclick="askQuickQuestion('What coaching programs do you offer?')">
+                        What coaching programs do you offer?
+                    </button>
+                </div>
+            </div>
+            
+            <div class="typing-indicator" id="typing-indicator">
+                <div class="typing-dots">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+
+            <!-- Scroll to bottom button -->
+            <button id="scroll-to-bottom" onclick="scrollToBottom()">
+                <i class="fas fa-chevron-down"></i> New messages
+            </button>
+        </div>
+        
+        <div id="chat-input-container">
+            <input 
+                type="text" 
+                id="chat-input" 
+                placeholder="Ask me anything about BYLD..." 
+                onkeypress="handleKeyPress(event)"
+            >
+            <button id="send-button" onclick="sendMessage()">
+                ➤
+            </button>
+        </div>
+    </div>
+
+    <script>
+        let chatbotVisible = false;
+        let isUserNearBottom = true;
+        let isStreaming = false;
+        let currentStreamingMessage = null;
+        const API_BASE_URL = 'http://192.168.1.235:8000';
+
+        function toggleChatbot() {
+            const container = document.getElementById('chatbot-container');
+            const toggle = document.getElementById('chatbot-toggle');
+            
+            chatbotVisible = !chatbotVisible;
+            
+            if (chatbotVisible) {
+                container.style.display = 'flex';
+                toggle.style.display = 'none';
+                document.getElementById('chat-input').focus();
+                
+                // Reset scroll tracking
+                setTimeout(() => {
+                    checkScrollPosition();
+                }, 100);
+            } else {
+                container.style.display = 'none';
+                toggle.style.display = 'flex';
+            }
+        }
+
+        // Enhanced scroll management
+        function setupScrollTracking() {
+            const messagesContainer = document.getElementById('chat-messages');
+            
+            messagesContainer.addEventListener('scroll', function() {
+                checkScrollPosition();
+            });
+        }
+
+        function checkScrollPosition() {
+            const messagesContainer = document.getElementById('chat-messages');
+            const scrollToBottomBtn = document.getElementById('scroll-to-bottom');
+            
+            const scrollPosition = messagesContainer.scrollTop + messagesContainer.clientHeight;
+            const scrollHeight = messagesContainer.scrollHeight;
+            
+            // Consider user "near bottom" if within 50px
+            if (scrollHeight - scrollPosition > 50) {
+                isUserNearBottom = false;
+                if (!isStreaming) {
+                    scrollToBottomBtn.style.display = 'block';
+                }
+            } else {
+                isUserNearBottom = true;
+                scrollToBottomBtn.style.display = 'none';
+            }
+        }
+
+        function scrollToBottom() {
+            const messagesContainer = document.getElementById('chat-messages');
+            messagesContainer.scrollTop = messagesContainer.scrollHeight;
+            document.getElementById('scroll-to-bottom').style.display = 'none';
+            isUserNearBottom = true;
+        }
+
+        function smartScroll() {
+            if (isUserNearBottom) {
+                const messagesContainer = document.getElementById('chat-messages');
+                messagesContainer.scrollTop = messagesContainer.scrollHeight;
+            }
+        }
+
+        // ENHANCED: Simple but effective markdown parser
+        function parseMarkdown(text) {
+            if (!text) return text;
+            
+            // Convert markdown to HTML with ChatGPT-like formatting
+            let html = text
+                // Headers
+                .replace(/^### (.*$)/gm, '<h3>$1</h3>')
+                .replace(/^## (.*$)/gm, '<h2>$1</h2>')
+                .replace(/^# (.*$)/gm, '<h1>$1</h1>')
+                
+                // Bold text
+                .replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>')
+                
+                // Italic text
+                .replace(/\*(.*?)\*/g, '<em>$1</em>')
+                
+                // Code blocks
+                .replace(/``````/gs, '<pre><code>$1</code></pre>')
+                
+                // Inline code
+                .replace(/`(.*?)`/g, '<code>$1</code>')
+                
+                // Unordered lists
+                .replace(/^\* (.+)$/gm, '<li>$1</li>')
+                .replace(/^- (.+)$/gm, '<li>$1</li>')
+                
+                // Ordered lists
+                .replace(/^\d+\. (.+)$/gm, '<li>$1</li>')
+                
+                // Line breaks and paragraphs
+                .replace(/\n\n/g, '</p><p>')
+                .replace(/\n/g, '<br>')
+                
+                // Wrap consecutive list items in ul tags
+                .replace(/(<li>.*<\/li>)/gs, function(match) {
+                    return '<ul>' + match + '</ul>';
+                })
+                
+                // Fix multiple ul tags
+                .replace(/<\/ul>\s*<ul>/g, '')
+                
+                // Wrap in paragraphs if not already wrapped
+                .replace(/^(?!<[h|u|o|p])/gm, '<p>')
+                .replace(/(?<!>)$/gm, '</p>');
+
+            // Clean up extra paragraph tags
+            html = html
+                .replace(/<p><\/p>/g, '')
+                .replace(/<p>(<[h|u|o])/g, '$1')
+                .replace(/(<\/[h|u|o].*>)<\/p>/g, '$1')
+                .replace(/<p>(<li>)/g, '$1')
+                .replace(/(<\/li>)<\/p>/g, '$1');
+
+            return html;
+        }
+
+        function handleKeyPress(event) {
+            if (event.key === 'Enter') {
+                sendMessage();
+            }
+        }
+
+        function askQuickQuestion(question) {
+            document.getElementById('chat-input').value = question;
+            sendMessage();
+        }
+
+        async function sendMessage() {
+            const input = document.getElementById('chat-input');
+            const message = input.value.trim();
+            
+            if (!message || isStreaming) return;
+
+            // Clear input and disable send button
+            input.value = '';
+            const sendButton = document.getElementById('send-button');
+            sendButton.disabled = true;
+
+            // Add user message to chat
+            addMessage(message, 'user');
+
+            // Show typing indicator
+            showTypingIndicator(true);
+
+            try {
+                // Try streaming first
+                await sendStreamingMessage(message);
+            } catch (error) {
+                console.error('Streaming failed, falling back to regular API:', error);
+                
+                // Fallback to regular API call
+                try {
+                    const response = await fetch(`${API_BASE_URL}/ask?query=${encodeURIComponent(message)}`, {
+                        method: 'GET',
+                        headers: {
+                            'accept': 'application/json'
+                        }
+                    });
+
+                    if (!response.ok) {
+                        throw new Error(`HTTP error! status: ${response.status}`);
+                    }
+
+                    const data = await response.json();
+                    
+                    // Hide typing indicator
+                    showTypingIndicator(false);
+                    
+                    let botResponse;
+                    if (data && data.answer && data.answer.trim()) {
+                        botResponse = data.answer;
+                    } else if (data && data.response && data.response.trim()) {
+                        botResponse = data.response;
+                    } else {
+                        botResponse = getFallbackResponse(message);
+                    }
+                    
+                    // Parse markdown and add the response
+                    addMarkdownMessage(botResponse, 'bot');
+
+                } catch (fallbackError) {
+                    console.error('Fallback API also failed:', fallbackError);
+                    showTypingIndicator(false);
+                    
+                    let fallbackResponse = getFallbackResponse(message);
+                    addMarkdownMessage(`Sorry, I'm having trouble connecting to our server. Here's what I can tell you:\n\n${fallbackResponse}`, 'bot');
+                }
+            } finally {
+                sendButton.disabled = false;
+                input.focus();
+                isStreaming = false;
+            }
+        }
+
+        async function sendStreamingMessage(message) {
+            return new Promise((resolve, reject) => {
+                isStreaming = true;
+                
+                // Hide typing indicator when streaming starts
+                showTypingIndicator(false);
+                
+                // Create bot message container for streaming
+                const messagesContainer = document.getElementById('chat-messages');
+                const messageDiv = document.createElement('div');
+                messageDiv.className = 'message streaming-message';
+                
+                const bubbleDiv = document.createElement('div');
+                bubbleDiv.className = 'message-bubble streaming-cursor';
+                bubbleDiv.innerHTML = ''; // Use innerHTML for formatted content
+                
+                // Add streaming status
+                const statusDiv = document.createElement('div');
+                statusDiv.className = 'streaming-status';
+                statusDiv.textContent = 'AI is thinking...';
+                
+                messageDiv.appendChild(bubbleDiv);
+                messageDiv.appendChild(statusDiv);
+                messagesContainer.appendChild(messageDiv);
+                
+                currentStreamingMessage = {
+                    div: messageDiv,
+                    bubble: bubbleDiv,
+                    status: statusDiv
+                };
+                
+                // Smart scroll after adding message
+                smartScroll();
+
+                // Create EventSource for streaming
+                const eventSource = new EventSource(`${API_BASE_URL}/stream?query=${encodeURIComponent(message)}`);
+                
+                let fullResponse = '';
+                let hasStarted = false;
+
+                eventSource.onmessage = function(event) {
+                    try {
+                        const data = JSON.parse(event.data);
+                        
+                        if (data.type === 'start') {
+                            hasStarted = true;
+                            statusDiv.textContent = 'Generating response...';
+                            console.log('Streaming started for query:', data.query);
+                        } else if (data.type === 'token') {
+                            // Use progressive streaming with basic formatting
+                            const targetText = data.full_content;
+                            
+                            // Update status
+                            statusDiv.textContent = `Generating... (${targetText.length} characters)`;
+                            
+                            // For streaming, show raw text to avoid parsing incomplete markdown
+                            bubbleDiv.innerHTML = targetText.replace(/\n/g, '<br>');
+                            
+                            smartScroll();
+                            
+                        } else if (data.type === 'end') {
+                            // Streaming completed - apply full markdown parsing
+                            fullResponse = data.final_answer;
+                            const fullyFormatted = parseMarkdown(fullResponse);
+                            bubbleDiv.innerHTML = fullyFormatted;
+                            
+                            // Remove streaming class and status
+                            messageDiv.className = 'message bot-message';
+                            bubbleDiv.className = 'message-bubble';
+                            statusDiv.remove();
+                            
+                            eventSource.close();
+                            isStreaming = false;
+                            currentStreamingMessage = null;
+                            console.log('Streaming completed');
+                            resolve();
+                            
+                        } else if (data.type === 'error') {
+                            // Error occurred
+                            console.error('Streaming error:', data.message);
+                            eventSource.close();
+                            
+                            // Remove the message and show error
+                            messageDiv.remove();
+                            isStreaming = false;
+                            currentStreamingMessage = null;
+                            reject(new Error(data.message));
+                        }
+                    } catch (parseError) {
+                        console.error('Error parsing streaming data:', parseError);
+                        console.log('Raw event data:', event.data);
+                    }
+                };
+
+                eventSource.onerror = function(event) {
+                    console.error('EventSource error:', event);
+                    eventSource.close();
+                    
+                    if (!hasStarted) {
+                        // Remove empty message if streaming never started
+                        messageDiv.remove();
+                        isStreaming = false;
+                        currentStreamingMessage = null;
+                        reject(new Error('Streaming connection failed'));
+                    } else {
+                        // If streaming was working but failed mid-way, format what we have
+                        const currentText = bubbleDiv.textContent || '';
+                        bubbleDiv.innerHTML = parseMarkdown(currentText);
+                        messageDiv.className = 'message bot-message';
+                        bubbleDiv.className = 'message-bubble';
+                        statusDiv.textContent = 'Connection interrupted';
+                        isStreaming = false;
+                        currentStreamingMessage = null;
+                        resolve();
+                    }
+                };
+
+                // Timeout after 60 seconds
+                setTimeout(() => {
+                    if (eventSource.readyState !== EventSource.CLOSED) {
+                        console.log('Streaming timeout, closing connection');
+                        eventSource.close();
+                        if (!hasStarted) {
+                            messageDiv.remove();
+                            isStreaming = false;
+                            currentStreamingMessage = null;
+                            reject(new Error('Streaming timeout'));
+                        } else {
+                            // Format final content
+                            const currentText = bubbleDiv.textContent || '';
+                            bubbleDiv.innerHTML = parseMarkdown(currentText);
+                            messageDiv.className = 'message bot-message';
+                            bubbleDiv.className = 'message-bubble';
+                            statusDiv.textContent = 'Response completed';
+                            isStreaming = false;
+                            currentStreamingMessage = null;
+                            resolve();
+                        }
+                    }
+                }, 60000);
+            });
+        }
+
+        // NEW: Add markdown message function
+        function addMarkdownMessage(message, sender) {
+            const messagesContainer = document.getElementById('chat-messages');
+            const messageDiv = document.createElement('div');
+            messageDiv.className = `message ${sender}-message`;
+            
+            const bubbleDiv = document.createElement('div');
+            bubbleDiv.className = 'message-bubble';
+            
+            if (sender === 'bot') {
+                // Parse markdown for bot messages
+                bubbleDiv.innerHTML = parseMarkdown(message);
+            } else {
+                // Keep user messages as plain text
+                bubbleDiv.textContent = message;
+            }
+            
+            messageDiv.appendChild(bubbleDiv);
+            messagesContainer.appendChild(messageDiv);
+            
+            // Smart scroll
+            smartScroll();
+        }
+
+        function addMessage(message, sender) {
+            addMarkdownMessage(message, sender);
+        }
+
+        function showTypingIndicator(show) {
+            const indicator = document.getElementById('typing-indicator');
+            
+            if (show) {
+                indicator.style.display = 'block';
+                smartScroll();
+            } else {
+                indicator.style.display = 'none';
+            }
+        }
+
+        // Updated fallback responses with markdown formatting like ChatGPT
+        function getFallbackResponse(question) {
+            const lowerQuestion = question.toLowerCase();
+            
+            if (lowerQuestion.includes('refund') || lowerQuestion.includes('cancel')) {
+                return `## Refund and Cancellation Policy
+
+**Full Refund Available:**
+* If you cancel at least **15 days before** the program start date
+* Excludes any non-refundable fees
+
+**Partial Refund (50% cancellation fee + taxes):**
+* If you cancel **between 15-7 days** before the program start date
+
+**No Refund:**
+* If you cancel **less than 7 days** before the program start date
+
+**BYLD Group Cancellation:**
+* If we cancel the program, you get a **full refund** including all fees
+
+**Contact:** info@byldgroup.com | 1800-102-1345`;
+            }
+            
+            if (lowerQuestion.includes('staffing') || lowerQuestion.includes('search')) {
+                return `## BYLD Group Staffing & Search Services
+
+**Core Solutions:**
+1. **General Staffing** - Contract and project-based hires
+2. **Permanent Staffing** - Skilled, high-performing talent
+3. **Government Schemes** - Cost-effective hiring with full compliance
+4. **Payroll Services** - Simplified payroll and compliance management
+
+**Value-Added Services:**
+* **Tech-enabled Solutions** - Attendance management and payroll sync
+* **Staff Engagement** programs
+* **Compliance Management**
+* **Short-term and Long-term** hiring expertise
+
+**YOMA Technologies:** Complete employee lifecycle automation through a single platform - from recruitment to training, payrolls, and payments.`;
+            }
+            
+            if (lowerQuestion.includes('yoma')) {
+                return `## YOMA Business Solutions
+
+**Key Features:**
+* **Cost-effective virtual hiring** solutions
+* **Broader candidate reach** across locations
+* **Skills and capability analysis** of candidates
+* **Online evaluation** processes and tests
+* **Global candidate assessment** capabilities
+
+**YOMA Technologies:**
+* **Complete employee lifecycle** management
+* **Payroll management** and documentation
+* **Statutory compliance** handling
+* **Incentives and disbursements**
+* **Exit formalities** and closures
+* **Automated processes** through single platform`;
+            }
+            
+            if (lowerQuestion.includes('coaching') || lowerQuestion.includes('training')) {
+                return `## BYLD Group Coaching & Training Programs
+
+**Coaching Services:**
+* **ICF Certified Coaching**
+* **InsideOut™ Coaching**
+* **Leadership Development** coaching
+* **Executive Coaching** for senior leaders
+
+**Training Programs:**
+* **Experiential Learning** solutions
+* **Leadership & Performance** development
+* **Team Effectiveness** programs
+* **Communication Skills** enhancement
+
+**Global Partnerships:**
+* Blanchard
+* Everything DiSC
+* The Five Behaviors
+* Crucial Learning
+* Eagle's Flight`;
+            }
+            
+            if (lowerQuestion.includes('contact') || lowerQuestion.includes('phone') || lowerQuestion.includes('email')) {
+                return `## Contact BYLD Group
+
+**Email:** info@byldgroup.com  
+**Phone:** 1800-102-1345  
+**Website:** https://byldgroup.com
+
+**Office Address:**
+BYLD Group Private Limited  
+2nd and 3rd Floor, Plot No. 48, Sector - 44  
+Opp. EPF Regional Office  
+Gurugram, Haryana - 122003, India
+
+**Office Hours:** 9:00 AM - 6:00 PM  
+**Available for:** Corporate training, staffing solutions, and leadership development needs`;
+            }
+            
+            return `## Welcome to BYLD Group! 🚀
+
+**Founded in 1998** - Leading provider of technology-enabled HR and business productivity solutions.
+
+**Our Services:**
+* **Leadership Development**
+* **Assessments** (DiSC®, Lumina Spark)
+* **Coaching** (ICF Certified)
+* **Experiential Learning**
+* **Staffing Solutions**
+
+**Our Impact:**
+* **500,000+** people trained
+* **Fortune 500** companies served
+* **10+** global partnerships
+
+How can I help you learn more about our specific services?`;
+        }
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Form submission handler
+        document.getElementById('contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for your interest! Our team will get back to you soon.');
+        });
+
+        // Initialize chatbot
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('BYLD Group ChatGPT-style streaming chatbot loaded successfully');
+            
+            // Setup scroll tracking
+            setupScrollTracking();
+            
+            // Test streaming endpoint availability
+            fetch(`${API_BASE_URL}/health`)
+                .then(response => response.json())
+                .then(data => console.log('API Health Check:', data))
+                .catch(error => console.log('API not available, will use fallback responses:', error));
+        });
+
+        // Keyboard shortcut to open chatbot (Ctrl/Cmd + /)
+        document.addEventListener('keydown', function(e) {
+            if ((e.ctrlKey || e.metaKey) && e.key === '/') {
+                e.preventDefault();
+                if (!chatbotVisible) {
+                    toggleChatbot();
+                }
+            }
+        });
+    </script>
+</body>
+</html>
